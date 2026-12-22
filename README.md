@@ -25,7 +25,7 @@ It exposes quantum simulation capabilities over standard **REST APIs**, enabling
 ## 🏗️ System & CI/CD Architecture
 
 ```text
-![System & CI/CD Architecture](./architecture.png)
+![System & CI/CD Architecture](./architecture.png.jpg)
 
 ```
 
